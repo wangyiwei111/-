@@ -1,0 +1,23 @@
+{
+  "name": "delta-escort-order-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "三角洲护航点单系统 - Vue3 + Express + SQLite 极简全栈课程项目",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c green,cyan \"npm run dev --workspace server\" \"npm run dev --workspace client\"",
+    "build": "npm install --include=dev --no-audit --no-fund && npm run build --workspace client",
+    "start": "npm run start --workspace server",
+    "dev:server": "npm run dev --workspace server",
+    "dev:client": "npm run dev --workspace client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

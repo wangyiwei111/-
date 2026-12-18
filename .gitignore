@@ -1,0 +1,32 @@
+# 依赖与构建产物
+node_modules/
+client/dist/
+
+# 环境变量（.env.example 可以提交）
+.env
+.env.*
+!.env.example
+
+# SQLite 数据库及附属文件（包含 server/data 下嵌套目录中的数据库）
+server/data/**/*.db
+server/data/**/*.db-*
+server/data/**/*.sqlite
+server/data/**/*.sqlite-*
+
+# 日志、本地备份与临时文件
+logs/
+backups/
+*.log
+npm-debug.log*
+*.pid
+*.tmp
+*.temp
+.cache/
+tmp/
+temp/
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
